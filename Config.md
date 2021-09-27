@@ -1,6 +1,6 @@
 BlitzSsentials Config!
 
-# Config for the MassSummon Command
+# MassSummon Command
 mass-summon:
   enable-max-ammount: false
   max-ammount: 100
@@ -17,8 +17,7 @@ mass-summon:
 - Remember the: Quotations ("<Mesaage>")
 - The Order of Messages is: Default-Personal, then Admin-Personal (If they have the permission), and last, Global
 
-# join-message:
-
+# Join Message
 Default Personal Message (Only users with the permission BlitzSsentials.join (default) can see this only, when they join)
   default-personal:
     enable-default-personal: true
@@ -34,8 +33,7 @@ Global Message (Everyone see's this when someone Joins)
     enable-global: true
     global-message: "&aWelcome &l%player% &ato the Server Everyone!"
 
-# leave-message: 
-
+# Leave Message
 Leave Message (Everyone see's this when someone Leaves)
   leave:
     enable-leave-message: true
