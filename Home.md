@@ -1,7 +1,8 @@
-Welcome to the Blitz-ssentials wiki! \n
+Welcome to the Blitz-ssentials wiki!
 
-Blitzssentials is by BlitzTDM. \n
-Blitzssentials is ran on TydiumCraft. \n
+Blitzssentials is by BlitzTDM.
+
+Blitzssentials is ran on TydiumCraft.
 
 Thank You:
 - Tydium
