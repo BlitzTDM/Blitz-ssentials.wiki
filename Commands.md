@@ -27,8 +27,8 @@
 - Noon
 - Night
 - Midnight
-*Weather*
 
+*Weather*
 - WClear
 - WRain
 - WThunder/WLighting
