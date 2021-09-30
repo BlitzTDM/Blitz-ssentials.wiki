@@ -1,4 +1,4 @@
-**BlitzSsentials.***
+# BlitzSsentials.*
 Default: OP
 - BlitzSsentials.test
 - BlitzSsentials.reload
