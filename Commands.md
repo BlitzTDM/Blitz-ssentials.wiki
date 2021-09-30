@@ -1,34 +1,56 @@
 # Plugin Commands
 - Test
+   - Test of the Plugin Works
 - TestJoin
+   - Test the Join Message
 - TestLeave
+   - Test the Leave Message
 - BZSsInfo
+   - See info about the Plugin
 - BZSsReloadPlugin
+   - Reload the Plugin
 - BZSsReloadConfig
+   - Reload the Plugin's Config
 
 # Custom Commands
 - MassSummon
+   - Summon multiple entities of one type
 
 # Helpful Commands
 - Heal
+   - Heal yourself or someone else
 - Feed
+   - Feed yourself or someone else
 - Fly
+   - Make yourself or someone else Fly
 - Vanish/Unvanish/ToggleVanish
+   - Make yourself Vanish
 
 # Shortcut Commands
 *Gamemode*
 - GMS
+   - Gamemode Survival
 - GMC
+   - Gamemode Creatice
 - GMSP
+   - Gamemode Spectator
 - GMA
+   - Gamemode Adventure
 
 *Time*
 - Day
+   - Set time to Day
 - Noon
+   - Set time to Noon
 - Night
+   - Set time to Night
 - Midnight
+   - Set time to Midnight
 
 *Weather*
 - WClear
+   - Set weather to Clear
 - WRain
+   - Set weather to Rain
 - WThunder/WLighting
+   - Set weather to Rain and have Lighting/Thunder
