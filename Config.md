@@ -11,7 +11,7 @@ BlitzSsentials Config!
 - Use %player% for Playername
 - Use %line% for Line
 - Use %plugin% for Plugin and Plugin Version (Admin Only)
-- Use %api% for Plugin's Spigot API and Dependancies (Admin Only)
+- Use %api% for Plugin's Spigot API and Dependencies (Admin Only)
 - Use & for color codes!
 - Use \n for Enter/Another Line
 
@@ -21,22 +21,29 @@ BlitzSsentials Config!
 
 # Join Message
 Default Personal Message (Only users with the permission BlitzSsentials.join (default) can see this only, when they join)
- - default-personal:
-   - enable-default-personal: true
-   - default-personal-message: "&6%line%\n&b[&3BZSs&b] &aWelcome, &l%player%!\n&6%line%"
-    
-Admin Personal Message (Only users with the permision BlitzSsentials.adminjoin can see this only, when they join)
- - admin-personal:
-   - enable-admin-personal: true
-   - admin-personal-message: "&bWelcome Admin/Operator!\n&r%plugin% - %api%\n&6%line%"
-    
-Global Message (Everyone see's this when someone Joins)
- - global:
-   - enable-global: true
-   - global-message: "&aWelcome &l%player% &ato the Server Everyone!"
+- enable-default-personal:
+   - True or False
+      - If true, when someone joins, they get a message only sent to them
+- default-personal-message:
+   - Default is: "&6%line%\n&b[&3BZSs&b] &aWelcome, &l%player%!\n&6%line%"
 
+Admin Personal Message (Only users with the permission BlitzSsentials.adminjoin can see this only when they join)
+- enable-admin-personal:
+   - True or False
+      - If true, when someone with BlitzSsentials.admin-join joins, they get a message only sent to them
+- admin-personal-message: 
+   - Default is: "&bWelcome Admin/Operator!\n&r%plugin% - %api%\n&6%line%"
+
+Global Message (Everyone sees this when someone Joins)
+- enable-global:
+   - True or False
+      - If true, when someone joins, everyone sees this message.
+- global-message: 
+   - Default is: "&aWelcome &l%player% &ato the Server Everyone!"
 # Leave Message
-- Leave Message (Everyone see's this when someone Leaves)
-  - leave:
-    - enable-leave-message: true
-    - leave-message: "&eSay Goodbye to &l%player% &eEveryone!"
+Leave Message (Everyone sees this when someone Leaves)
+- enable-leave-message:
+   - True or False
+      - If true, when someone leaves, everyone sees this message.
+- leave-message: 
+   - Default is: "&eSay Goodbye to &l%player% &eEveryone!"
