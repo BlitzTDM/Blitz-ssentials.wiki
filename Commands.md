@@ -21,12 +21,14 @@
 - GMC
 - GMSP
 - GMA
+
 *Time*
 - Day
 - Noon
 - Night
 - Midnight
 *Weather*
+
 - WClear
 - WRain
 - WThunder/WLighting
