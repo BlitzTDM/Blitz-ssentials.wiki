@@ -1,3 +1,3 @@
-Blitzssentials by BlitzTDM
-[My YouTube](https://YouTube.com/BlitzTDM)
+Blitzssentials by BlitzTDM |
+[My YouTube](https://YouTube.com/BlitzTDM) |
 [TydiumCraft Website](https://TydiumCraft.net)
