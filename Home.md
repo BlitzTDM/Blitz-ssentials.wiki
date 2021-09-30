@@ -1,8 +1,8 @@
-Welcome to the Blitz-ssentials wiki!
+Welcome to the Blitz-ssentials wiki! \n
 
-Blitzssentials is by BlitzTDM.
-Blitzssentials is ran on TydiumCraft.
+Blitzssentials is by BlitzTDM. \n
+Blitzssentials is ran on TydiumCraft. \n
 
 Thank You:
-Tydium
-LLEVC (Cole)
+- Tydium
+- LLEVC (Cole)
