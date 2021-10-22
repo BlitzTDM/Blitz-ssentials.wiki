@@ -19,7 +19,14 @@ BlitzSsentials Config!
 - Remember the: Quotations ("<Mesaage>")
 - The Order of Messages is: Default-Personal, then Admin-Personal (If they have the permission), and last, Global
 
-# Join Message
+# Join Config
+Join Sound (When people join, this sound will play!)
+- join-sound:
+   - *true* or *false*
+   - Default Sound is: "ENTITY_PLAYER_LEVELUP"
+   - Default Volume is: 10
+   - Default Pitch is: 0
+
 Default Personal Message (Only users with the permission BlitzSsentials.join (default) can see this only, when they join)
 - enable-default-personal:
    - *true* or *false*
@@ -40,7 +47,7 @@ Global Message (Everyone sees this when someone Joins)
       - If true, when someone joins, everyone sees this message.
 - global-message: 
    - Default is: "&aWelcome &l%player% &ato the Server Everyone!"
-# Leave Message
+# Leave Config
 Leave Message (Everyone sees this when someone Leaves)
 - enable-leave-message:
    - *true* or *false*
