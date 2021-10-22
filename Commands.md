@@ -25,6 +25,8 @@
    - Make yourself or someone else Fly
 - Vanish/Unvanish/ToggleVanish
    - Make yourself Vanish
+- God
+   - Make yourself invincible and able to Fly
 
 # Shortcut Commands
 *Gamemode*
