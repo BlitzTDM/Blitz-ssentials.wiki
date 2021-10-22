@@ -7,7 +7,7 @@ BlitzSsentials Config!
 - max-amount:
    - A number
       - The Number specifies the max amount you can summon for mass summon, only if enable-max-amount is true.
-# VARIABLES:
+# PLACEHOLDERS:
 - Use %player% for Playername
 - Use %line% for Line
 - Use %plugin% for Plugin and Plugin Version (Admin Only)
@@ -86,7 +86,7 @@ join-sound:
   volume: 10
   pitch: 0
   
-# VARIABLES:
+# PLACEHOLDERS:
 # Use %player% for Playername
 # Use %line% for Line
 # Use %plugin% for Plugin and Plugin Version (Admin Only)
