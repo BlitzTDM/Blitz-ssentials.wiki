@@ -8,11 +8,15 @@ Default: OP
 - BlitzSsentials.adminhelp
 - BlitzSsentials.join
 - BlitzSsentials.fly
+- BlitzSsentials.fly.other
 - BlitzSsentials.plugininfo
 - BlitzSsentials.masssummon
 - BlitzSsentials.feed
+- BlitzSsentials.feed.other
 - BlitzSsentials.heal
+- BlitzSsentials.heal.other
 - BlitzSsentials.vanish
+- BlitzSsentials.god
 Included Groups:
 - BlitzSsentials.admin/BlitzSsentials.op
 - BlitzSsentials.refillhungerhealth
@@ -26,12 +30,14 @@ Included Groups:
 
 # BlitzSsentials.admin/BlitzSsentials.op
 Default: OP
+- BlitzSsentials.test
 - BlitzSsentials.adminhelp
 - BlitzSsentials.join
 - BlitzSsentials.fly
 - BlitzSsentials.plugininfo
 - BlitzSsentials.adminjoin
 - BlitzSsentials.gamemode
+- BlitzSsentials.god
 
 # BlitzSsentials.refillhungerhealth
 - BlitzSsentials.heal
