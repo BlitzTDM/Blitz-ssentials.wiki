@@ -7,7 +7,7 @@ BlitzSsentials Config!
 - max-amount:
    - A number
       - The Number specifies the max amount you can summon for mass summon, only if enable-max-amount is true.
-# PLACEHOLDERS:
+# Placeholders:
 - Use %player% for Playername
 - Use %line% for Line
 - Use %plugin% for Plugin and Plugin Version (Admin Only)
@@ -15,7 +15,7 @@ BlitzSsentials Config!
 - Use & for color codes!
 - Use \n for Enter/Another Line
 
-# NOTES:
+# Notes:
 - Remember the: Quotations ("<Mesaage>")
 - The Order of Messages is: Default-Personal, then Admin-Personal (If they have the permission), and last, Global
 
