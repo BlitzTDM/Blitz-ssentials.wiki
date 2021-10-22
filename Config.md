@@ -49,7 +49,7 @@ Leave Message (Everyone sees this when someone Leaves)
    - Default is: "&eSay Goodbye to &l%player% &eEveryone!"
 
 # DEFAULT CONFIG:
-`# BlitzSsentials Config!
+```# BlitzSsentials Config!
 
 # -----------------------------------------------------------
 # MAIN/GENERAL CONFIG
@@ -115,4 +115,4 @@ leave-message:
 # -----------------------------------------------------------
 # END OF JOIN/LEAVE CONFIG
 # -----------------------------------------------------------
-# More to be added!`
+# More to be added!```
