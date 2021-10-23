@@ -10,3 +10,5 @@ All my Config Placeholder's only work in the config!
 Thank You:
 - Tydium
 - LLEVC (Cole)
+- Supershadic106
+- ItzTyler
