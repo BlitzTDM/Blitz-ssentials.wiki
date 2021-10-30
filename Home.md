@@ -11,4 +11,4 @@ Thank You:
 - Tydium | (Testing, Usage, and Ideas)
 - LLEVC (Cole) | (Testing, Usage, and Ideas)
 - Supershadic106 | (Support)
-- ItzTyler | (Testing and Usage)
+- ItzTyler | (Testing, Usage, and Idea)
