@@ -3,6 +3,7 @@ Welcome to the Blitz-ssentials wiki!
 Blitzssentials is by BlitzTDM.
 
 Blitzssentials is ran on TydiumCraft.
+Blitzssentials is ran on ThunderboltMC.
 
 Currently no API's are supported yet,
 All my Config Placeholder's only work in the config!
