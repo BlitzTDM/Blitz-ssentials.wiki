@@ -17,6 +17,7 @@ Default: OP
 - BlitzSsentials.heal.other
 - BlitzSsentials.vanish
 - BlitzSsentials.god
+
 Included Groups:
 - BlitzSsentials.admin/BlitzSsentials.op
 - BlitzSsentials.refillhungerhealth
