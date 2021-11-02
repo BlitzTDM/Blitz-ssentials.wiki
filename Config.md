@@ -1,5 +1,20 @@
 BlitzSsentials Config!
 
+# Launch Pad
+- enable-launchpad
+   - *true* or *false*
+      - If true, then whenever someone steps on the chosen blocks, the get launched.
+- top-block and bottom-block
+   - The top-block would be a pressure plate or the block that the player is INSIDE of.
+   - The bottom-block would be the block that the player STAND ON TOP of.
+- sound-1 and sound-2
+   - The first sound is when the player is FIRST LAUNCHED.
+   - The second sound is after the launch-delay when LAUNCHED TO X-Z DIRECTION.
+   - The sound volume and pitch are adjustable on both, to disable sound, set volume to 0.
+- particle
+   - The particle gets placed when the player is FIRST LAUNCHED.
+   - The particle count is adjustable, to disable particle, set count to 0.
+
 # MassSummon Command
 - enable-max-amount:
    - *true* or *false*
