@@ -13,10 +13,16 @@ Default: OP
 - BlitzSsentials.masssummon
 - BlitzSsentials.feed
 - BlitzSsentials.feed.other
+- BlitzSsentials.feed.all
 - BlitzSsentials.heal
 - BlitzSsentials.heal.other
+- BlitzSsentials.heal.all
 - BlitzSsentials.vanish
 - BlitzSsentials.god
+- BlitzSsentials.tphere
+- BlitzSsentials.tpall
+- BlitzSsentials.kill.all
+- BlitzSsentials.kill.all.avoid
 
 Included Groups:
 - BlitzSsentials.admin/BlitzSsentials.op
@@ -39,6 +45,7 @@ Default: OP
 - BlitzSsentials.adminjoin
 - BlitzSsentials.gamemode
 - BlitzSsentials.god
+- BlitzSsentials.tphere
 
 # BlitzSsentials.refillhungerhealth
 - BlitzSsentials.heal
