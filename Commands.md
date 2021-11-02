@@ -11,6 +11,9 @@
    - Reload the Plugin
 - BZSsReloadConfig
    - Reload the Plugin's Config
+   - Updates if ConfigOld.yml isn't present
+- BZSsUpdate
+   - Checks for Updates for Plugin and Config
 
 # Custom Commands
 - MassSummon
@@ -58,3 +61,9 @@
    - Set weather to Rain
 - WThunder/WLighting
    - Set weather to Rain and have Lighting/Thunder
+
+*TP*
+- TpHere
+   - Teleport Someone to You
+- TpAll
+   - Teleport Everyone to You
