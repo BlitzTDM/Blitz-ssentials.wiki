@@ -18,15 +18,17 @@
 
 # Helpful Commands
 - Heal
-   - Heal yourself or someone else
+   - Heal yourself, someone else, or everyone
 - Feed
-   - Feed yourself or someone else
+   - Feed yourself, someone else, or everyone
 - Fly
    - Make yourself or someone else Fly
 - Vanish/Unvanish/ToggleVanish
    - Make yourself Vanish
 - God
    - Make yourself invincible and able to Fly
+- KillAll
+   - Kill Everyone
 
 # Shortcut Commands
 *Gamemode*
