@@ -5,6 +5,8 @@
    - Test the Join Message
 - TestLeave
    - Test the Leave Message
+- JoinPos
+   - Set Join Position or Go there
 - BZSsInfo
    - See info about the Plugin
 - BZSsReloadPlugin
@@ -67,3 +69,9 @@
    - Teleport Someone to You
 - TpAll
    - Teleport Everyone to You
+
+# Default Rank Commands
+- BZSsHelp
+  - Sends you small Help Menu
+- Spawn
+   - Sends you to Spawn
