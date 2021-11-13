@@ -24,24 +24,25 @@ BlitzSsentials Config!
       - The Number specifies the max amount you can summon for mass summon, only if enable-max-amount is true.
 
 # Broadcasts/Countdown
-- Countdown
+Countdown
    - end-message:
       - Set Message when Countdown ends
       - Can be Disabled
-- Broadcasts
-   - end-message:
-      - Set Message when Broadcast Countdown ends
-      - Can be Disabled
-   - /BC
-      - prefix:
-           - Set prefix for when you send a broadcast
-           - Can be Disabled
-   - /Alert
-      - prefix:
-           - Set prefix for when you send a broadcast
-           - Can be Disabled
-      - sound:
-           - Set a sound when you send a Alert
+
+Broadcasts
+- end-message:
+   - Set Message when Broadcast Countdown ends
+   - Can be Disabled
+- /BC
+   - prefix:
+        - Set prefix for when you send a broadcast
+        - Can be Disabled
+- /Alert
+   - prefix:
+        - Set prefix for when you send a broadcast
+        - Can be Disabled
+   - sound:
+        - Set a sound when you send an Alert
            - Set volume to 0 to disable
 
 # Placeholders:
@@ -57,38 +58,45 @@ BlitzSsentials Config!
 - The Order of Messages is: Default-Personal, then Admin-Personal (If they have the permission), and last, Global
 
 # Join Config
+Join Position (When people join, they get sent to this position)
+- join-position:
+   - Can be Disabled (Default Disabled)
+   - Set World
+   - Set Coordinates
+   - Set Facing
+
 Join Sound (When people join, this sound will play!)
 - join-sound:
-   - *true* or *false*
+   - Can be Disabled
    - Default Sound is: "ENTITY_PLAYER_LEVELUP"
    - Default Volume is: 10
    - Default Pitch is: 0
 
 Default Personal Message (Only users with the permission BlitzSsentials.join (default) can see this only, when they join)
 - enable-default-personal:
-   - *true* or *false*
-      - If true, when someone joins, they get a message only sent to them
+   - Can be Disabled
+      - If enabled, when someone joins, they get a message only sent to them
 - default-personal-message:
    - Default is: "&6%line%\n&b[&3BZSs&b] &aWelcome, &l%player%!\n&6%line%"
 
 Admin Personal Message (Only users with the permission BlitzSsentials.adminjoin can see this only when they join)
 - enable-admin-personal:
-   - *true* or *false*
-      - If true, when someone with BlitzSsentials.admin-join joins, they get a message only sent to them
+   - Can be Disabled
+      - If enabled, when someone with BlitzSsentials.admin-join joins, they get a message only sent to them
 - admin-personal-message: 
    - Default is: "&bWelcome Admin/Operator!\n&r%plugin% - %api%\n&6%line%"
 
 Global Message (Everyone sees this when someone Joins)
 - enable-global:
-   - *true* or *false*
-      - If true, when someone joins, everyone sees this message.
+   - Can be Disabled
+      - If enabled, when someone joins, everyone sees this message.
 - global-message: 
    - Default is: "&aWelcome &l%player% &ato the Server Everyone!"
 # Leave Config
 Leave Message (Everyone sees this when someone Leaves)
 - enable-leave-message:
-   - *true* or *false*
-      - If true, when someone leaves, everyone sees this message.
+   - Can be Disabled
+      - If enabled, when someone leaves, everyone sees this message.
 - leave-message: 
    - Default is: "&eSay Goodbye to &l%player% &eEveryone!"
 
@@ -124,6 +132,31 @@ launchpad:
   launch-delay: 5
   XZ-launch: 2
 
+# Broadcast a Countdown to the whole Server or get Personal messages of a Countdown!
+countdown:
+  personal:
+    enable-prefix: true
+    prefix: "&8[&7Personal Countdown&8] &r"
+    end-message: "&cPersonal Countdown Ended!"
+  bc:
+    enable-prefix: true
+    prefix: "&8[&7Countdown&8] &r"
+    end-message: "&8[&7Countdown&8] &cCountdown Ended!"
+    
+# Broadcast or Alert Messages to the whole Server!
+broadcast:
+  bc-server:
+    enable-prefix: true
+    prefix: "&7[&cBroadcast&7] &r"
+  bc-alert:
+    enable-prefix: true
+    prefix: "&8[&4ALERT&8] &r"
+# Make sure that the sound is valid! (use /playsound to test and/or find sounds)
+    enable-sound: true
+    sound: "block.anvil.land"
+    volume: 2
+    pitch: -10
+
 # -----------------------------------------------------------
 # END OF MAIN/GENERAL CONFIG
 # -----------------------------------------------------------
@@ -137,6 +170,17 @@ mass-summon:
 # END OF COMMANDS CONFIG
 # -----------------------------------------------------------
 # JOIN/LEAVE CONFIG
+
+join-position:
+  enable-join-position: false
+# Specify which world
+  world: "world"
+# Make sure that Coordinates are Correct (Use /tp to test)
+  x: 0
+  y: 64
+  z: 0
+  pitch: 0
+  yaw: 0
 
 # When someone joins, they hear a sound!
 # Make sure that the sound is valid! (use /playsound to test and/or find sounds)
