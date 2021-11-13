@@ -64,3 +64,4 @@ Default: OP
 # BlitzSsentials.default
 Default: New Player/Main
 - BlitzSsentials.join
+- BlitzSsentials.spawn
