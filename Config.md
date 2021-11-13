@@ -22,6 +22,28 @@ BlitzSsentials Config!
 - max-amount:
    - A number
       - The Number specifies the max amount you can summon for mass summon, only if enable-max-amount is true.
+
+# Broadcasts/Countdown
+- Countdown
+   - end-message:
+      - Set Message when Countdown ends
+      - Can be Disabled
+- Broadcasts
+   - end-message:
+      - Set Message when Broadcast Countdown ends
+      - Can be Disabled
+   - /BC
+      - prefix:
+           - Set prefix for when you send a broadcast
+           - Can be Disabled
+   - /Alert
+      - prefix:
+           - Set prefix for when you send a broadcast
+           - Can be Disabled
+      - sound:
+           - Set a sound when you send a Alert
+           - Set volume to 0 to disable
+
 # Placeholders:
 - Use %player% for Playername
 - Use %line% for Line
