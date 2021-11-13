@@ -23,11 +23,13 @@ Default: OP
 - BlitzSsentials.tpall
 - BlitzSsentials.kill.all
 - BlitzSsentials.kill.all.avoid
+- BlitzSsentials.countdown
 
 Included Groups:
 - BlitzSsentials.admin/BlitzSsentials.op
 - BlitzSsentials.refillhungerhealth
 - BlitzSsentials.gamemode
+- BlitzSsentials.broadcast.*
 
 # BlitzSsentials.gamemode
 - BlitzSsentials.gms
@@ -46,10 +48,18 @@ Default: OP
 - BlitzSsentials.gamemode
 - BlitzSsentials.god
 - BlitzSsentials.tphere
+- BlitzSsentials.broadcast.server
+- BlitzSsentials.broadcast.alert
+- BlitzSsentials.countdown
 
 # BlitzSsentials.refillhungerhealth
 - BlitzSsentials.heal
 - BlitzSsentials.feed
+
+# BlitzSsentials.broadcast.*
+- BlitzSsentials.broadcast.countdown
+- BlitzSsentials.broadcast.server
+- BlitzSsentials.broadcast.alert
 
 # BlitzSsentials.default
 Default: New Player/Main
