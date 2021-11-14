@@ -2,6 +2,9 @@ Welcome to the Blitz-ssentials wiki!
 
 Blitzssentials is by BlitzTDM.
 
+More Help Needed?
+[Join my Discord](https://Discord.gg/6juBWFF)
+
 Blitzssentials is ran on TydiumCraft.
 Blitzssentials is ran on ThunderboltMC.
 
